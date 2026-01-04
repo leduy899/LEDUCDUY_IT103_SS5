@@ -1,0 +1,27 @@
+div {
+    text-align: center;
+}
+
+#td{
+    color: rgb(44, 129, 168);
+}
+
+h2 {
+    color: deepskyblue;
+}
+
+#d1 {
+    color: red;
+}
+
+#d2 {
+    font-style: italic;
+}
+
+#d3 {
+    text-decoration: underline;
+}
+
+#d4 {
+    font-weight: bold;
+}

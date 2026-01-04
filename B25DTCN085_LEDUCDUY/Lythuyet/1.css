@@ -1,0 +1,52 @@
+* {
+    font-size: 50px;
+}
+
+p {
+    background-color: aquamarine;
+}
+
+h2 {
+    color: blue;
+}
+
+#btn {
+    background-color: coral;
+    color: white;
+}
+
+.an {
+    text-decoration: wavy blue;
+}
+
+li > b {
+    color: red;
+}
+
+h1 + p {
+    color: pink;
+}
+
+li b {
+    text-decoration: overline;
+}
+
+input[type="text"]{
+    background-color: red;
+}
+
+a:link{
+    color: pink;
+}
+
+a:visited{
+    color: red;
+}
+
+a:hover{
+    color: coral;
+}
+
+a:active{
+    color: yellow;
+}

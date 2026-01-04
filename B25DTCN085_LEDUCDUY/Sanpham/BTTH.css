@@ -1,0 +1,47 @@
+#tD {
+    color: white;
+    background-color: rgb(0, 191, 255);
+    text-align: center;
+}
+
+#td1 {
+    font-style: italic;
+}
+ 
+#body {
+    background-color: azure;
+}
+
+h2 {
+    color: darkblue;
+}
+
+span {
+    color: deepskyblue;
+    font-style: italic;
+}
+
+.li{
+    list-style-type: none;
+}
+
+.li:hover{
+    color: cornflowerblue;
+}
+
+#wa {
+    color: red;
+    font-style: italic;
+}
+
+#tD2 {
+    background-color: rgb(0, 191, 255); 
+    color:white;           
+    width: 100%;                
+    font-weight: bold;              
+    font-size: 24px;               
+    text-align: center;            
+    display: flex;
+    justify-content: center;   
+    align-items: center;
+}

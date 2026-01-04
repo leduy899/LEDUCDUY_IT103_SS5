@@ -1,0 +1,22 @@
+.td {
+    text-align: center;
+    display: block;
+}
+
+h1 {
+    color: #1e90ff;
+    line-height: 0px;
+}
+
+input {
+    border-color: #1e90ff;
+}
+
+textarea {
+    border-color: #1e90ff;
+}
+
+button {
+    background-color: #00bfff;
+    color: white;
+}

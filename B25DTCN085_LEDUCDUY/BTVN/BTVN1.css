@@ -1,0 +1,15 @@
+div {
+    background-color: #1eff29;
+    color: black;
+    text-align: center;
+}
+
+h1 {
+    font-weight: bold;
+    font-size: 40px;
+}
+
+p {
+    font-style: italic;
+    font-size: 20px;
+}

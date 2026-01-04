@@ -1,0 +1,21 @@
+div {
+    background-color: #f4f4f9;
+}
+
+h1 {
+    color: #1e90ff;
+    font-size: 20px;
+    line-height: 0px;
+}
+
+#td {
+    text-align: center;
+}
+
+#to {
+    text-decoration: line-through underline;
+}
+
+#d {
+    letter-spacing: 2px;
+}
